@@ -22,7 +22,12 @@ statistics : 이 객체는 동영상에 관한 통계가 포함되어 있음.
 https://youtube.googleapis.com/youtube/v3/videos?part=statistics&id=z8gl6HcWqCA&key=[YOUR_API_KEY]
 ```
 
-# 응답
+part를 여러개 사용하여 snippet과 statistics을 같이 가져오는것도 가능함
+```
+https://youtube.googleapis.com/youtube/v3/videos?part=snippet,statistics&id=z8gl6HcWqCA&key=[YOUR_API_KEY]
+```
+
+# 응답 (statistics만 가져올 경우)
 ```
 {
   "kind": "youtube#videoListResponse",
