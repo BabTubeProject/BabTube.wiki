@@ -69,3 +69,7 @@ https://youtube.googleapis.com/youtube/v3/search?part=snippet&maxResults=1&q=무
   ]
 }
 ```
+
+# 영상 불러오기
+영상을 가져오고 싶은경우
+https://www.youtube.com/embed/[영상 ID]
