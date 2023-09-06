@@ -1,7 +1,7 @@
 # [Youtube 검색 API](https://developers.google.com/youtube/v3/docs/search/list?hl=ko&apix_params=%7B%22part%22%3A%5B%22snippet%22%5D%2C%22eventType%22%3A%22none%22%2C%22q%22%3A%22무한도전%22%2C%22type%22%3A%5B%22video%22%5D%7D#usage) 정리
 
 사용할 매개변수
-- path: 필수로 필요함, **snippet**을 입력하면 영상 id, 타이틀, 설명등 여러 정보가 출력됨
+- part: 필수로 필요함, **snippet**을 입력하면 영상 id, 타이틀, 설명등 여러 정보가 출력됨
 - channelId: 검색할떄 특정 채널(유튜버 이름)의 영상만 보게하기 위한 필터기능, 안넣어도 상관없다
 - maxResults: 검색시 나오는 데이터의 최대 갯수 지정, 설정 안할시 5개가 나옴.
 - order: 비디오 정보에 대한 정렬 기능
