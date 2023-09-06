@@ -50,3 +50,89 @@ https://youtube.googleapis.com/youtube/v3/videos?part=snippet,statistics&id=z8gl
   }
 }
 ```
+# 응답 (snippet, statistics 둘다 가지고 오는 경우)
+```
+{
+    "kind": "youtube#videoListResponse",
+    "etag": "3u2zncq7VWwDkBciTGXcANAuulA",
+    "items": [
+        {
+            "kind": "youtube#video",
+            "etag": "ACZqf6EFlRW8-2BpT7iJQEnmnu4",
+            "id": "z8gl6HcWqCA",
+            "snippet": {
+                "publishedAt": "2023-09-05T08:30:08Z",
+                "channelId": "UC9idb-NIhZrI6wkPesc3MUg",
+                "title": "[#무한도전] 🙋‍♂형돈: 와 군대에서 먹던 라면맛이야❤ 🤦‍♂재석: 그럼 군대로 돌아가. | 무한도전⏱오분순삭 MBC080209방송",
+                "description": "#오분순삭 #무한도전\n\n*무한도전 다시 보기 \n\n✔ WAVVE : \nhttps://www.wavve.com/player/vod?programid=M_T72108G&page=1\n✔ iMBC : \nhttp://playvod.imbc.com/Vod/VodPlay?broadcastId=1000786100000100000\n✔ 카카오페이지\n(2006년~2015년) : https://page.kakao.com/home?seriesId=52717733\n(2015년~2018년) : https://page.kakao.com/home?seriesId=51222860\n✔ 네이버시리즈 \n(pc) : https://series.naver.com/broadcasting/detail.nhn?productNo=442717\n(moblie) : https://series.naver.com/broadcasting/detail.nhn?productNo=515199\n✔ 왓챠플레이 : https://play.watcha.net/search?q=%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84 \n✔ 곰TV : http://www.gomtv.com/622537",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/z8gl6HcWqCA/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/z8gl6HcWqCA/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/z8gl6HcWqCA/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/z8gl6HcWqCA/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/z8gl6HcWqCA/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "오분순삭",
+                "tags": [
+                    "오분순삭",
+                    "무한도전",
+                    "무도레전드",
+                    "유재석",
+                    "정준하",
+                    "박명수",
+                    "정형돈",
+                    "하하",
+                    "노홍철",
+                    "길",
+                    "전진",
+                    "광희",
+                    "조세호",
+                    "양세형",
+                    "김태호",
+                    "라면",
+                    "먹방",
+                    "군대",
+                    "썰"
+                ],
+                "categoryId": "24",
+                "liveBroadcastContent": "none",
+                "localized": {
+                    "title": "[#무한도전] 🙋‍♂형돈: 와 군대에서 먹던 라면맛이야❤ 🤦‍♂재석: 그럼 군대로 돌아가. | 무한도전⏱오분순삭 MBC080209방송",
+                    "description": "#오분순삭 #무한도전\n\n*무한도전 다시 보기 \n\n✔ WAVVE : \nhttps://www.wavve.com/player/vod?programid=M_T72108G&page=1\n✔ iMBC : \nhttp://playvod.imbc.com/Vod/VodPlay?broadcastId=1000786100000100000\n✔ 카카오페이지\n(2006년~2015년) : https://page.kakao.com/home?seriesId=52717733\n(2015년~2018년) : https://page.kakao.com/home?seriesId=51222860\n✔ 네이버시리즈 \n(pc) : https://series.naver.com/broadcasting/detail.nhn?productNo=442717\n(moblie) : https://series.naver.com/broadcasting/detail.nhn?productNo=515199\n✔ 왓챠플레이 : https://play.watcha.net/search?q=%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84 \n✔ 곰TV : http://www.gomtv.com/622537"
+                },
+                "defaultAudioLanguage": "ko"
+            },
+            "statistics": {
+                "viewCount": "242957",
+                "likeCount": "1843",
+                "favoriteCount": "0",
+                "commentCount": "183"
+            }
+        }
+    ],
+    "pageInfo": {
+        "totalResults": 1,
+        "resultsPerPage": 1
+    }
+}
+```
